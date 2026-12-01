@@ -58,7 +58,7 @@ Currently exploring different areas of software development, experimenting with 
 ### `$ ls ./projects`
 
 | Project | Description | Tech |
-|:--|:--|:--|:--|
+|:--|:--|:--|
 | Restaurant Management System | Restaurant operations management application | C# |
 | Home Rental Service | A home rental service application | Java |
 | Lumen | A peer to peer skill sharing platform | HTML, CSS, Javascript, PHP |
